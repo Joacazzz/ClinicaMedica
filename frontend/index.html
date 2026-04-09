@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Médica</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Clínica Médica (Arquitetura Limpa)</h1>
+
+      <section>
+        <h2>Cadastro de Pacientes</h2>
+        <form id="patient-form">
+          <input name="name" placeholder="Nome" required />
+          <input name="birthDate" type="date" required />
+          <input name="phone" placeholder="Telefone" required />
+          <button type="submit">Cadastrar paciente</button>
+        </form>
+        <ul id="patients-list"></ul>
+      </section>
+
+      <section>
+        <h2>Cadastro de Médicos</h2>
+        <form id="doctor-form">
+          <input name="name" placeholder="Nome" required />
+          <input name="specialty" placeholder="Especialidade" required />
+          <button type="submit">Cadastrar médico</button>
+        </form>
+        <ul id="doctors-list"></ul>
+      </section>
+
+      <section>
+        <h2>Agendamento de Consultas</h2>
+        <form id="appointment-form">
+          <select name="patientId" id="patient-select" required></select>
+          <select name="doctorId" id="doctor-select" required></select>
+          <input name="dateTime" type="datetime-local" required />
+          <input name="notes" placeholder="Observações" />
+          <button type="submit">Agendar consulta</button>
+        </form>
+        <ul id="appointments-list"></ul>
+      </section>
+
+      <p id="feedback"></p>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
