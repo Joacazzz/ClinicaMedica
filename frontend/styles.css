@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fb;
+  color: #0b1f3a;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(11, 31, 58, 0.08);
+}
+
+section {
+  margin-bottom: 2rem;
+  border: 1px solid #e4e8f1;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+form {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+input,
+select,
+button {
+  padding: 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #c6d0e1;
+}
+
+button {
+  background: #1f63ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #164fce;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+#feedback {
+  font-weight: 600;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "clinica-medica-clean-architecture",
+  "version": "1.0.0",
+  "description": "Sistema fullstack de clínica médica com arquitetura limpa",
+  "type": "module",
+  "main": "backend/src/interface/http/server.js",
+  "scripts": {
+    "start": "node backend/src/interface/http/server.js",
+    "dev": "node backend/src/interface/http/server.js"
+  }
+}
